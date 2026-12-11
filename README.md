@@ -34,6 +34,9 @@ npm run examples ts    # only Q9–Q14
 
 ## Testing
 
+The screenshots below are real captures of an xterm terminal on Ubuntu 24.04,
+with each command typed in and run.
+
 ### Unit tests – `npm test`
 
 Tests are grouped by question. For each one there are the examples from the
@@ -46,7 +49,7 @@ SQLite database and check the rows each query returns.
 
 ### Type check – `npm run typecheck`
 
-![tsc --noEmit with no errors](docs/screenshots/02-typecheck.png)
+![tsc --noEmit finishing with exit code 0](docs/screenshots/02-typecheck.png)
 
 ### SQL output on the sample data – `npm run examples sql`
 
