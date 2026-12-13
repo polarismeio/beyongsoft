@@ -1,5 +1,3 @@
-// small shared helpers for the brute-force checks
-
 export function permutations<T>(items: T[]): T[][] {
   if (items.length <= 1) return [items.slice()];
   const out: T[][] = [];

@@ -1,7 +1,4 @@
-// Q13 - sort arr1 by the order given in arr2, the rest ascending at the end.
-//
-// Values are limited to 0..1000, so a counting array is simpler and faster
-// than a custom comparator: O(n + m + 1001).
+// Values are 0..1000, so a counting array is enough.
 
 const MAX_VALUE = 1000;
 
@@ -16,7 +13,7 @@ export function relativeSortArray(arr1: number[], arr2: number[]): number[] {
     count[x] = 0;
   }
 
-  // whatever is left wasn't in arr2, walk the values in ascending order
+  // values not in arr2, ascending
   for (let v = 0; v <= MAX_VALUE; v++) {
     for (let i = 0; i < count[v]; i++) result.push(v);
   }

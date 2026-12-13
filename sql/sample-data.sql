@@ -1,5 +1,4 @@
--- Sample data from the question set, all tables in one file.
--- Used by `npm run examples` to show each query's output.
+-- Sample data from the question set.
 
 -- Q4
 CREATE TABLE Employee (id INT PRIMARY KEY, salary INT);

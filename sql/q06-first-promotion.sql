@@ -1,6 +1,4 @@
--- Q6: each employee's first (earliest) promotion.
--- If an employee could get two promotions in the same year, ROW_NUMBER keeps
--- just one of them; switch to RANK() to return both.
+-- Use RANK() instead if two promotions in the same year should both show.
 WITH ranked AS (
   SELECT
     employee_id,

@@ -1,12 +1,4 @@
-// Q11 - largest integer you can paint with total cost exactly `target`.
-//
-// A longer number is always bigger, so first find the max number of digits
-// for every cost 0..target (unbounded knapsack, dp[t] = max digits with cost
-// exactly t, -Infinity if impossible). Then build the answer greedily from
-// the front: take the biggest digit that still lets us finish with the
-// max length.
-//
-// Time O(9 * target), space O(target).
+// dp[t] = max digit count for exact cost t, then build greedily from digit 9 down.
 
 export function largestNumber(cost: number[], target: number): string {
   const dp = new Array<number>(target + 1).fill(-Infinity);

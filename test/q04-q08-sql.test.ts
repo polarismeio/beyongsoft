@@ -1,6 +1,4 @@
-// Runs every query in sql/ against an in-memory SQLite database
-// (node:sqlite, built into Node 24) loaded with the sample data from the
-// task, plus a few extra edge cases.
+// Runs each query in sql/ against an in-memory SQLite database.
 
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -16,7 +14,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
     return db.prepare(sql).all().map((row) => ({ ...row }));
   }
 
-  // ---------- Q4 ----------
+  // Q4
   const Q4 = 'q04-second-highest-salary.sql';
   const employeeTable = (rows: [number, number][]) => `
     CREATE TABLE Employee (id INTEGER PRIMARY KEY, salary INTEGER);
@@ -44,7 +42,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
     assert.deepEqual(query(Q4, employeeTable([])), [{ SecondHighestSalary: null }]);
   });
 
-  // ---------- Q5 ----------
+  // Q5
   const Q5 = 'q05-immediate-first-orders.sql';
   const deliveryTable = (rows: [number, number, string, string][]) => `
     CREATE TABLE Delivery (
@@ -86,7 +84,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
     assert.deepEqual(rows, [{ immediate_percentage: 33.33 }]);
   });
 
-  // ---------- Q6 ----------
+  // Q6
   const Q6 = 'q06-first-promotion.sql';
   const promotionsSetup = `
     CREATE TABLE Promotions (employee_id INTEGER, department TEXT, year INTEGER, new_title TEXT);
@@ -117,7 +115,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
     assert.deepEqual(query(Q6, setup), [{ employee_id: 5, year: 2015, new_title: 'Ops Intern' }]);
   });
 
-  // ---------- Q7 ----------
+  // Q7
   const Q7 = 'q07-second-highest-per-dept.sql';
   const employeesSetup = `
     CREATE TABLE employees (emp_id INTEGER PRIMARY KEY, salary INTEGER, dept TEXT);
@@ -145,7 +143,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
     assert.deepEqual(query(Q7, setup), []);
   });
 
-  // ---------- Q8 ----------
+  // Q8
   const Q8 = 'q08-string-attributes-by-extension.sql';
   const pipelineSetup = (extraFiles = '', extraRules = '') => `
     CREATE TABLE uploaded_file (
@@ -169,9 +167,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
   `;
 
   test('Q8 sample data', () => {
-    // NOTE: the "expected results" table in the task (15 / 21 / 9 / 17) can't come
-    // from the sample rows shown - they only have 5 rules in total. This is what
-    // the sample data actually produces.
+    // The PDF's expected table (15/21/9/17) doesn't match these rows, see README.
     assert.deepEqual(query(Q8, pipelineSetup()), [
       { Total_counts: 1, extension: 'csv' },
       { Total_counts: 0, extension: 'docx' },

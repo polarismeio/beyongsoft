@@ -1,6 +1,4 @@
--- Q5: % of customers whose first order was immediate, 2 decimals.
--- The task guarantees exactly one order per customer on the earliest date,
--- so joining on (customer_id, first order date) gives one row per customer.
+-- Join each customer to their earliest order.
 SELECT ROUND(
   100.0 * SUM(CASE WHEN d.order_date = d.customer_pref_delivery_date THEN 1 ELSE 0 END)
   / COUNT(*),

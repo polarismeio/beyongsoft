@@ -1,9 +1,4 @@
--- Q8: number of extracted attributes of type 'string' for files uploaded in 2024,
--- grouped by file extension.
--- LEFT JOINs so extensions with no string attributes still show up with 0
--- (the expected output lists all four extensions). The type filter sits in
--- the ON clause, not in WHERE, otherwise it would turn the LEFT JOIN into an
--- inner join. A date range instead of YEAR(upload_date) keeps it index friendly.
+-- Type filter is in ON, not WHERE, so extensions with 0 string attributes stay.
 SELECT
   COUNT(ac.attribute_id) AS Total_counts,
   uf.extension

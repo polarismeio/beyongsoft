@@ -1,9 +1,4 @@
-// Q12 - reorder log files: letter-logs first (sorted by content, then id),
-// digit-logs after, in their original order.
-//
-// Split into two buckets, sort only the letter-logs. O(n * L * log n).
-// Note: plain < / > on purpose, not localeCompare. The task asks for
-// lexicographic order and localeCompare can order some characters differently.
+// Plain < and > instead of localeCompare, the task wants lexicographic order.
 
 function compare(a: string, b: string): number {
   if (a === b) return 0;
@@ -19,7 +14,7 @@ export function reorderLogs(logs: string[]): string[] {
     const id = log.slice(0, space);
     const content = log.slice(space + 1);
 
-    // all words after the id are the same type, so checking the first char is enough
+    // all words after the id are the same type
     if (content[0] >= '0' && content[0] <= '9') {
       digitLogs.push(log);
     } else {

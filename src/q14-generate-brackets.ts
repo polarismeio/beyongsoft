@@ -1,9 +1,4 @@
-// Q14 - all well-formed combinations of n pairs of square brackets.
-//
-// Backtracking: add "[" while we still have some left, add "]" only when it
-// closes an open one. Every path that reaches length 2n is valid, so we
-// never build an invalid string. The result count is the nth Catalan number
-// (1430 for n = 8).
+// Only close a bracket when one is open, so every result is valid.
 
 export function generateBrackets(n: number): string[] {
   const result: string[] = [];

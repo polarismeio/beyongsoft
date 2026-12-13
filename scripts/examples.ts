@@ -1,8 +1,4 @@
-// Prints the output of every example from the question set.
-//
-//   npm run examples        # everything
-//   npm run examples sql    # only Q4-Q8
-//   npm run examples ts     # only Q9-Q14
+// Usage: npm run examples [sql|ts]
 
 import { readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';

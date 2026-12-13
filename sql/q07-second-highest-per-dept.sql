@@ -1,7 +1,4 @@
--- Q7: employees on the second-highest salary level of their department.
--- DENSE_RANK puts ties on the same rank without gaps, so:
---   * everyone sharing the 2nd salary gets rank 2
---   * a department with only one salary level has no rank 2 and drops out
+-- DENSE_RANK keeps ties together; a dept with one salary level has no rank 2.
 WITH ranked AS (
   SELECT
     emp_id,
