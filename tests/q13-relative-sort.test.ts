@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { relativeSortArray } from '../src/q13.ts';
+import { relativeSortArray } from '../src/q13-relative-sort.ts';
 import { seededRandom } from './helpers.ts';
 
 describe('Q13 - relative sort array', () => {

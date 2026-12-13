@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { rearrangeDigits } from '../src/q10.ts';
+import { rearrangeDigits } from '../src/q10-rearrange-digits.ts';
 import { permutations, seededRandom } from './helpers.ts';
 
 describe('Q10 - rearrange digits', () => {

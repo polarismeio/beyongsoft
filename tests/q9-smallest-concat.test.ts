@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { smallestConcatenation } from '../src/q9.ts';
+import { smallestConcatenation } from '../src/q9-smallest-concat.ts';
 import { permutations, seededRandom } from './helpers.ts';
 
 describe('Q9 - smallest concatenation', () => {

@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { generateBrackets } from '../src/q14.ts';
+import { generateBrackets } from '../src/q14-generate-brackets.ts';
 
 describe('Q14 - generate brackets', () => {
   function isBalanced(s: string): boolean {
