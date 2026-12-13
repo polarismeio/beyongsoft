@@ -1,6 +1,6 @@
 import { describe, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { largestNumber } from '../src/q11-paint-largest-number.ts';
+import { largestNumber } from '../src/q11.ts';
 import { seededRandom } from './helpers.ts';
 
 describe('Q11 - paint the largest number', () => {

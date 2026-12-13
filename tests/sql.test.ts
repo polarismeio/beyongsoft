@@ -15,7 +15,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
   }
 
   // Q4
-  const Q4 = 'q04-second-highest-salary.sql';
+  const Q4 = 'q4.sql';
   const employeeTable = (rows: [number, number][]) => `
     CREATE TABLE Employee (id INTEGER PRIMARY KEY, salary INTEGER);
     ${rows.map(([id, s]) => `INSERT INTO Employee VALUES (${id}, ${s});`).join('\n')}
@@ -43,7 +43,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
   });
 
   // Q5
-  const Q5 = 'q05-immediate-first-orders.sql';
+  const Q5 = 'q5.sql';
   const deliveryTable = (rows: [number, number, string, string][]) => `
     CREATE TABLE Delivery (
       delivery_id INTEGER PRIMARY KEY,
@@ -85,7 +85,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
   });
 
   // Q6
-  const Q6 = 'q06-first-promotion.sql';
+  const Q6 = 'q6.sql';
   const promotionsSetup = `
     CREATE TABLE Promotions (employee_id INTEGER, department TEXT, year INTEGER, new_title TEXT);
     INSERT INTO Promotions VALUES
@@ -116,7 +116,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
   });
 
   // Q7
-  const Q7 = 'q07-second-highest-per-dept.sql';
+  const Q7 = 'q7.sql';
   const employeesSetup = `
     CREATE TABLE employees (emp_id INTEGER PRIMARY KEY, salary INTEGER, dept TEXT);
     INSERT INTO employees VALUES
@@ -144,7 +144,7 @@ describe('Q4-Q8 - SQL queries (in-memory SQLite)', () => {
   });
 
   // Q8
-  const Q8 = 'q08-string-attributes-by-extension.sql';
+  const Q8 = 'q8.sql';
   const pipelineSetup = (extraFiles = '', extraRules = '') => `
     CREATE TABLE uploaded_file (
       file_id INTEGER PRIMARY KEY, category_id INTEGER, upload_date TEXT, file_title TEXT, extension TEXT

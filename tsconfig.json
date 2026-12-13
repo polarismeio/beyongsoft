@@ -13,9 +13,5 @@
       "node"
     ]
   },
-  "include": [
-    "src",
-    "test",
-    "scripts"
-  ]
+  "include": ["src", "tests", "examples.ts"]
 }

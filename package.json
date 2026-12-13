@@ -5,9 +5,9 @@
   "description": "Take-home assessment: API design, SQL and TypeScript exercises",
   "type": "module",
   "scripts": {
-    "test": "node --test --disable-warning=ExperimentalWarning test/*.test.ts",
+    "test": "node --test --disable-warning=ExperimentalWarning tests/*.test.ts",
     "typecheck": "tsc --noEmit",
-    "examples": "node --disable-warning=ExperimentalWarning scripts/examples.ts"
+    "examples": "node --disable-warning=ExperimentalWarning examples.ts"
   },
   "engines": {
     "node": ">=23.6"

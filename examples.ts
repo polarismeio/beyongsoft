@@ -4,26 +4,26 @@ import { readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { isDeepStrictEqual } from 'node:util';
 
-import { smallestConcatenation } from '../src/q09-smallest-concatenation.ts';
-import { rearrangeDigits } from '../src/q10-rearrange-digits.ts';
-import { largestNumber } from '../src/q11-paint-largest-number.ts';
-import { reorderLogs } from '../src/q12-reorder-logs.ts';
-import { relativeSortArray } from '../src/q13-relative-sort.ts';
-import { generateBrackets } from '../src/q14-generate-brackets.ts';
+import { smallestConcatenation } from './src/q9.ts';
+import { rearrangeDigits } from './src/q10.ts';
+import { largestNumber } from './src/q11.ts';
+import { reorderLogs } from './src/q12.ts';
+import { relativeSortArray } from './src/q13.ts';
+import { generateBrackets } from './src/q14.ts';
 
 const only = process.argv[2];
 
 function runSqlExamples(): void {
-  const read = (file: string) => readFileSync(new URL(`../sql/${file}`, import.meta.url), 'utf8');
+  const read = (file: string) => readFileSync(new URL(`./sql/${file}`, import.meta.url), 'utf8');
   const db = new DatabaseSync(':memory:');
   db.exec(read('sample-data.sql'));
 
   const queries = [
-    ['Q4  Second highest salary', 'q04-second-highest-salary.sql'],
-    ['Q5  Immediate first orders', 'q05-immediate-first-orders.sql'],
-    ['Q6  First promotion per employee', 'q06-first-promotion.sql'],
-    ['Q7  Second highest salary per department', 'q07-second-highest-per-dept.sql'],
-    ['Q8  String attributes by extension (2024)', 'q08-string-attributes-by-extension.sql'],
+    ['Q4  Second highest salary', 'q4.sql'],
+    ['Q5  Immediate first orders', 'q5.sql'],
+    ['Q6  First promotion per employee', 'q6.sql'],
+    ['Q7  Second highest salary per department', 'q7.sql'],
+    ['Q8  String attributes by extension (2024)', 'q8.sql'],
   ];
 
   for (const [title, file] of queries) {

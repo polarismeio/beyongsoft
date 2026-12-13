@@ -6,7 +6,7 @@ from this repo, so this file is the reference I used while taking it.
 
 **Result:** 25 / 25 (100%)
 
-![W3Schools React quiz result](../docs/screenshots/05-react-quiz-result.png)
+![W3Schools React quiz result](../screenshots/react-quiz.png)
 
 ## Answer reference
 
