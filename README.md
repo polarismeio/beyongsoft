@@ -1,4 +1,4 @@
-# Frontend Engineer take-home
+# Full Stack Engineer take-home
 
 My answers to the question set.
 
