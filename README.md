@@ -8,7 +8,7 @@ quiz, five SQL queries and six coding problems in TypeScript, with tests.
 ```
 01-ride-sharing-api/README.md   Q1  REST API design (endpoints, payloads, errors)
 02-banking-auth/README.md       Q2  API keys vs OAuth2 vs JWT for a banking app
-03-react-quiz/README.md         Q3  W3Schools React quiz (taken online, notes)
+03-react-quiz/README.md         Q3  W3Schools React quiz (taken online, notes + result)
 sql/                            Q4–Q8  one .sql file per question + sample-data.sql
 src/                            Q9–Q14 TypeScript solutions
 test/                           tests for everything above (SQL included)
@@ -64,7 +64,7 @@ The sample tables from the question set are in
 
 ### React quiz (Q3)
 
-Taken on the W3Schools site. My notes are in [03-react-quiz/README.md](03-react-quiz/README.md).
+Taken on the W3Schools site: **25 / 25**. Screenshot and notes are in [03-react-quiz/README.md](03-react-quiz/README.md).
 
 ### What isn't covered
 

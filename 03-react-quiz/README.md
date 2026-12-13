@@ -4,6 +4,10 @@ The quiz has to be taken live at <https://www.w3schools.com/react/react_quiz.asp
 (25 questions, shown one at a time, score at the end). It can't be submitted
 from this repo, so this file is the reference I used while taking it.
 
+**Result:** 25 / 25 (100%)
+
+![W3Schools React quiz result](../docs/screenshots/05-react-quiz-result.png)
+
 ## Answer reference
 
 Q1 of the quiz is "What is React?" and the answer is **a JavaScript library for building user interfaces**.
